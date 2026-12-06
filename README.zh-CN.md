@@ -51,22 +51,11 @@ HoldemForge 是一套开箱即用的**德州扑克俱乐部平台**。玩家可�
 
 ## 截图
 
-### 牌桌
-
 <p>
-  <img src="assets/screenshots/table-your-turn.jpg" alt="轮到你出手：七人桌的操作盘" width="200">
-  <img src="assets/screenshots/table-bet-sizing.jpg" alt="翻牌后选下注额" width="200">
-  <img src="assets/screenshots/table-facing-all-in.jpg" alt="面对全下" width="200">
-  <img src="assets/screenshots/table-two-pair-wins.jpg" alt="两对赢下底池" width="200">
-</p>
-
-### 俱乐部与大厅
-
-<p>
-  <img src="assets/screenshots/login.jpg" alt="登录" width="200">
-  <img src="assets/screenshots/inbox.jpg" alt="消息" width="200">
-  <img src="assets/screenshots/tables.jpg" alt="进行中的牌桌" width="200">
-  <img src="assets/screenshots/stats.jpg" alt="生涯数据" width="200">
+  <img src="assets/screenshots/sign-in.jpg" alt="登录页，可选手机号或邮箱" width="200">
+  <img src="assets/screenshots/news.jpg" alt="首页的消息与资讯" width="200">
+  <img src="assets/screenshots/clubs.jpg" alt="三个俱乐部，各有一桌在打" width="200">
+  <img src="assets/screenshots/facing-raise.jpg" alt="九人牌桌，面对加注，按底池比例的下注按钮" width="200">
 </p>
 
 ## 技术栈

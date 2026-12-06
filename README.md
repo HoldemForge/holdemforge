@@ -51,22 +51,11 @@ HoldemForge is a ready-to-deploy **Texas Hold'em platform for private clubs**. P
 
 ## Screenshots
 
-### At the table
-
 <p>
-  <img src="assets/screenshots/table-your-turn.jpg" alt="Your turn: the action panel at a seven-player table" width="200">
-  <img src="assets/screenshots/table-bet-sizing.jpg" alt="Bet sizing on the flop" width="200">
-  <img src="assets/screenshots/table-facing-all-in.jpg" alt="Facing an all-in" width="200">
-  <img src="assets/screenshots/table-two-pair-wins.jpg" alt="Two pair wins the pot" width="200">
-</p>
-
-### Clubs and lobby
-
-<p>
-  <img src="assets/screenshots/login.jpg" alt="Sign in" width="200">
-  <img src="assets/screenshots/inbox.jpg" alt="Inbox" width="200">
-  <img src="assets/screenshots/tables.jpg" alt="Live tables" width="200">
-  <img src="assets/screenshots/stats.jpg" alt="Career stats" width="200">
+  <img src="assets/screenshots/sign-in.jpg" alt="Sign-in screen with phone and email options" width="200">
+  <img src="assets/screenshots/news.jpg" alt="Home screen with messages and news" width="200">
+  <img src="assets/screenshots/clubs.jpg" alt="Three clubs, each with a live table" width="200">
+  <img src="assets/screenshots/facing-raise.jpg" alt="Nine-player table, facing a raise with pot-fraction bet buttons" width="200">
 </p>
 
 ## Built with
