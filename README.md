@@ -17,7 +17,11 @@
   <a href="https://holdemforge.com">Website</a> ·
   <a href="#whats-included">What's included</a> ·
   <a href="https://github.com/holdemforge/holdem-core">Open-source toolkit</a> ·
-  <a href="README.zh-CN.md">中文</a>
+  <a href="https://github.com/HoldemForge/texas-holdem-source-code-zh">中文</a>
+</p>
+
+<p align="center">
+  🎮 Want to try it first? <a href="#contact"><b>Contact us</b></a> for a personal demo account and play on a live server.
 </p>
 
 ---
