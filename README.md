@@ -36,3 +36,5 @@ HoldemForge is an independent studio that builds poker software: a self-hosted T
 - Email: [hello@holdemforge.com](mailto:hello@holdemforge.com)
 - Telegram: [@holdemforge](https://t.me/holdemforge)
 - Website: [holdemforge.com](https://holdemforge.com)
+
+**Official contact only:** hello@holdemforge.com and Telegram @holdemforge. We never message you first — anyone else is not us.
