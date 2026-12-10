@@ -10,7 +10,8 @@
 <p align="center">
   <a href="https://holdemforge.com">Website</a> ·
   <a href="#contact">Contact</a> ·
-  <a href="https://github.com/HoldemForge/texas-holdem-source-code-zh">中文</a>
+  <a href="https://github.com/HoldemForge/texas-holdem-source-code-zh">中文</a> ·
+  <a href="https://github.com/HoldemForge/texas-holdem-source-code-zh/blob/main/README.zh-Hant.md">繁體</a>
 </p>
 
 ---
@@ -23,6 +24,7 @@ HoldemForge is an independent studio that builds poker software: a self-hosted T
 | [**texas-holdem-source-code-zh**](https://github.com/HoldemForge/texas-holdem-source-code-zh) | 德州扑克源码 — 同一套平台的中文介绍 |
 | [**holdem-core**](https://github.com/HoldemForge/holdem-core) | Open-source Texas Hold'em toolkit for TypeScript: hand evaluator, equity, side pots, shuffle (MIT) |
 | [**poker-odds-calculator**](https://github.com/HoldemForge/poker-odds-calculator) | Free poker odds calculator for Hold'em, Short Deck and Omaha — [try it online](https://holdemforge.com/poker-odds-calculator/) |
+| [**poker-starting-hand-equity**](https://github.com/HoldemForge/poker-starting-hand-equity) | Preflop equity of every starting hand at 2–9 players, Hold'em and Short Deck: open dataset and npm package — [see the chart](https://holdemforge.com/poker-starting-hand-chart/) |
 
 🎮 Want to try the platform? [Contact us](#contact) for a personal demo account and play on a live server.
 
